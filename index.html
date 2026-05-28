@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprovação de Timesheets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <h1>Aprovação de Timesheets</h1>
+        <div id="manager-view">
+            <h2>Timesheets Pendentes</h2>
+            <ul id="timesheet-list"></ul>
+        </div>
+        <div id="collaborator-view" style="display: none;">
+            <h2>Feedback do Timesheet</h2>
+            <div id="feedback-message"></div>
+            <textarea id="correction-input" placeholder="Faça as correções necessárias..."></textarea>
+            <button id="resubmit-btn">Reenviar Timesheet</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
